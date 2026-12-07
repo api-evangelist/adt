@@ -153,11 +153,12 @@ Data models expressed in JSON Structure.
 - [Platform Api Video Clip List Structure](https://apis.io/json-structure/adt/platform-api-video-clip-list-structure/)
 - [Platform Api Video Clip Structure](https://apis.io/json-structure/adt/platform-api-video-clip-structure/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Adt Business Api Context](https://apis.io/jsonld/adt/adt-business-api-context/)
+- [Adt Context](https://apis.io/jsonld/adt/adt-context/)
 - [Adt Platform Api Context](https://apis.io/jsonld/adt/adt-platform-api-context/)
 
 #### Vocabulary (1)
@@ -212,11 +213,12 @@ Postman and Open Collection request collections.
 - [ADT Business Access Codes Users API](https://apis.io/collections/adt/open-adt-users-api/)
 - [ADT Business Access Codes Video API](https://apis.io/collections/adt/open-adt-video-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [ADT — jsonschema rules](https://apis.io/rules/adt/adt-jsonschema-spectral-rules/)
+- [ADT API Rules](https://apis.io/rules/adt/adt-rules/)
 - [ADT API Rules](https://apis.io/rules/adt/adt-spectral-rules/)
 
 #### Security (2)
@@ -255,6 +257,7 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.adt.com)
+- [Getting started](https://help.adt.com/article/adt-business-getting-started)
 - [Support](https://www.adt.com/support)
 - [Blog](https://www.adt.com/about-adt/news)
 - [Terms of service](https://www.adt.com/terms-of-service)
@@ -262,7 +265,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.7** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 34.6** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -271,9 +274,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 45.5 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 39.3 |
-| Access clarity | 27.7 |
+| Access clarity | 27.6 |
 
-**Agent readiness 36.6** — agent-ready
+**Agent readiness 42.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -283,7 +286,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -298,12 +301,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adt/](https://apis.io/providers/adt/).
 
